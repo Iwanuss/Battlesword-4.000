@@ -12,6 +12,14 @@
 (+) Przedmioty magiczne: Arcymistrzowskie - Plazmoidyczne Symulakrum
 (+) Walka: Statusy - Wrażliwość
 (+) Przedmioty magiczne: Boskie - Nić Czasu
+(+) Przedmioty magiczne: Arcymistrzowskie - Ostatni Lament
+(+) Przedmioty magiczne: Arcymistrzowskie - Palma Śniącego
+(+) Przedmioty magiczne: Arcymistrzowskie - Fontanna Potęgi
+(+) Przedmioty magiczne: Arcymistrzowskie - Krasnoludzkie Gogle
+(+) Przedmioty magiczne: Arcymistrzowskie - Szara Zasłona
+(+) Przedmioty magiczne: Arcymistrzowskie - Nocne Łuski
+(+) Przedmioty magiczne: Arcymistrzowskie - Potworny Koncentrat Energetyczny
+(+) Przedmioty magiczne: Arcymistrzowskie - Powstająca Nadzieja
 
 # 0.1.23
 (+) Przedmioty magiczne: Mityczne - Boska Wola
