@@ -20,6 +20,15 @@
 (+) Przedmioty magiczne: Arcymistrzowskie - Nocne Łuski
 (+) Przedmioty magiczne: Arcymistrzowskie - Potworny Koncentrat Energetyczny
 (+) Przedmioty magiczne: Arcymistrzowskie - Powstająca Nadzieja
+(+) Przedmioty magiczne: Mityczne - Szepczący We Mgle
+(+) Przedmioty magiczne: Mityczne - Uziemienie
+(+) Przedmioty magiczne: Mityczne - Ukryte Ostrze
+(+) Przedmioty magiczne: Mityczne - Jeżynowiec
+(+) Przedmioty magiczne: Mityczne - Lisi Cień
+(+) Przedmioty magiczne: Mityczne - Czarne Zwątpienie
+(+) Przedmioty magiczne: Mityczne - Błyszczyk
+(+) Przedmioty magiczne: Mityczne - Nasiono Kataklizmu
+(+) Przedmioty magiczne: Mityczne - Czcigodna Żywica
 
 # 0.1.23
 (+) Przedmioty magiczne: Mityczne - Boska Wola

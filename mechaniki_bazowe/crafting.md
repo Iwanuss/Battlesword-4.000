@@ -106,7 +106,7 @@ Rzut k100:
 * 83-85: Pancerz +1
 * 86-88: Bariera +5
 * 89-91: Stamina / Mana +1
-* 92-94: HP +3
+* 92-94: HP +5
 * 95-96: Szczęście (Ułatwienie)
 * 97-98: Odporność na Śmierć +1
 * 99-100: Poczytalność (Ułatwienie) +3
